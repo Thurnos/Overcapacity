@@ -1,0 +1,5 @@
+PASS: manual dispatch, capacity, patience, scoring, slow motion, 5-day run, upgrades, break rooms and rewards. Delivered=137, reputation=100, tips=8712
+PASS: native LOOK route, position, express, hold/board, capacity, Corporate HQ week, metrics and achievements. Delivered=143, reputation=100, tips=14178
+PASS: content catalog, protected manual calls, native ETA, automatic reassignment, augments, Friday outage, hotel full week, profile round trip, inspector rendering. Hotel delivered=140, reputation=100, tips=15468
+PASS: original uploaded simulator and integrated default benchmark match byte-for-byte (12 dispatcher/scenario combinations).
+PASS: Linux/Xvfb launch stayed running for 4 seconds until deliberately terminated; no error output. Headless UI rendered all screenshot screens. Windows launch not manually tested.

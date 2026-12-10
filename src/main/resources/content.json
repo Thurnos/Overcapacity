@@ -1,0 +1,214 @@
+{
+  "passengers": {
+    "WORKER": {
+      "name": "Office worker",
+      "kg": 75,
+      "cells": 1,
+      "patience": 55,
+      "penalty": 1
+    },
+    "HEAVY": {
+      "name": "Heavy passenger",
+      "kg": 120,
+      "cells": 1,
+      "patience": 55,
+      "penalty": 1
+    },
+    "MOVER": {
+      "name": "Couch mover",
+      "kg": 160,
+      "cells": 4,
+      "patience": 43,
+      "penalty": 1
+    },
+    "WHEELCHAIR": {
+      "name": "Wheelchair user",
+      "kg": 110,
+      "cells": 2,
+      "patience": 68,
+      "penalty": 3
+    },
+    "EXEC": {
+      "name": "Impatient exec",
+      "kg": 80,
+      "cells": 1,
+      "patience": 32,
+      "penalty": 4
+    },
+    "INTERVIEW": {
+      "name": "Late for interview",
+      "kg": 70,
+      "cells": 1,
+      "patience": 30,
+      "penalty": 2
+    },
+    "INFLUENCER": {
+      "name": "Influencer",
+      "kg": 65,
+      "cells": 1,
+      "patience": 55,
+      "penalty": 2
+    },
+    "GUEST": {
+      "name": "Hotel guest",
+      "kg": 100,
+      "cells": 2,
+      "patience": 65,
+      "penalty": 1
+    }
+  },
+  "upgrades": {
+    "SPEED": {
+      "name": "High-speed motor",
+      "description": "Cars travel 25% faster",
+      "tag": "SPEED"
+    },
+    "DOORS": {
+      "name": "Faster doors",
+      "description": "Door time -15%",
+      "tag": "SPEED"
+    },
+    "CABLES": {
+      "name": "Reinforced cables",
+      "description": "+150 kg per car",
+      "tag": "FREIGHT"
+    },
+    "WIDER": {
+      "name": "Wider car",
+      "description": "+3 floor cells per car",
+      "tag": "FREIGHT"
+    },
+    "MUSIC": {
+      "name": "Elevator music",
+      "description": "Patience drain -20%",
+      "tag": "HOSPITALITY"
+    },
+    "MIRROR": {
+      "name": "Mirror on the wall",
+      "description": "Patience drain -10%",
+      "tag": "HOSPITALITY"
+    },
+    "CAR": {
+      "name": "Extra shaft",
+      "description": "Add one car (max 5)",
+      "tag": "FREIGHT"
+    },
+    "SMART": {
+      "name": "Smart dispatch",
+      "description": "Unlock automatic dispatch toggle",
+      "tag": "EXPRESS"
+    },
+    "EXPRESS": {
+      "name": "Express motor",
+      "description": "Express cars +25% speed",
+      "tag": "EXPRESS"
+    },
+    "COST": {
+      "name": "Route intelligence",
+      "description": "Cost-based dispatch + ETA",
+      "tag": "EXPRESS"
+    },
+    "PARK": {
+      "name": "Predictive parking",
+      "description": "Idle automated cars anticipate demand",
+      "tag": "EXPRESS"
+    },
+    "FORECAST": {
+      "name": "Patience forecast",
+      "description": "Extra planning charge each day",
+      "tag": "HOSPITALITY"
+    },
+    "REASSIGN": {
+      "name": "Collective intelligence",
+      "description": "Reassign automatic calls when 5s faster",
+      "tag": "EXPRESS"
+    },
+    "PRIORITY": {
+      "name": "Urgency dispatch",
+      "description": "Prioritize calls with low patience",
+      "tag": "HOSPITALITY"
+    },
+    "ZONE": {
+      "name": "Floor zoning",
+      "description": "Automatic cars prefer their own zones",
+      "tag": "EXPRESS"
+    },
+    "TIP_JAR": {
+      "name": "Premium service",
+      "description": "+1.5 base tips and +4 score fare",
+      "tag": "HOSPITALITY"
+    },
+    "TURBO": {
+      "name": "Turbo relay",
+      "description": "All cars +12% speed per relay",
+      "tag": "SPEED"
+    },
+    "COUNTERWEIGHT": {
+      "name": "Counterweight",
+      "description": "+75 kg and +1 cell per car",
+      "tag": "FREIGHT"
+    },
+    "CHAOS_CHIP": {
+      "name": "Chaos chip",
+      "description": "+10% tips per chip",
+      "tag": "CHAOS"
+    },
+    "BUFFER": {
+      "name": "Emergency buffer",
+      "description": "Restore 8 reputation (max 100)",
+      "tag": "CHAOS"
+    }
+  },
+  "augments": {
+    "JAZZ": {
+      "name": "Elevator Jazz",
+      "description": "Patience drain -25%, grows with clean time",
+      "tag": "HOSPITALITY"
+    },
+    "FREIGHT": {
+      "name": "Freight Guild",
+      "description": "Couch deliveries pay 3x; faster loading",
+      "tag": "FREIGHT"
+    },
+    "COMPRESSION": {
+      "name": "Compression Field",
+      "description": "Up to +20% speed with load",
+      "tag": "SPEED"
+    },
+    "MOMENTUM": {
+      "name": "Express Momentum",
+      "description": "Express stops stack +5% speed; resets on failure",
+      "tag": "EXPRESS"
+    },
+    "HERO": {
+      "name": "Rush Hour Hero",
+      "description": "+10% speed per 10 combo during rush",
+      "tag": "EXPRESS"
+    },
+    "RED_CARPET": {
+      "name": "Red Carpet",
+      "description": "Execs tip 5x; other patience drains 20% faster",
+      "tag": "HOSPITALITY"
+    },
+    "CHAOS": {
+      "name": "Chaos Theory",
+      "description": "Each served stop adds 1% to tips; resets on failure",
+      "tag": "CHAOS"
+    },
+    "OVERTIME": {
+      "name": "Overtime",
+      "description": "Tips x2; rush traffic +50%",
+      "tag": "CHAOS"
+    },
+    "CONCIERGE": {
+      "name": "Concierge",
+      "description": "Fast deliveries pay 1.5x",
+      "tag": "HOSPITALITY"
+    },
+    "BULK": {
+      "name": "Bulk discount",
+      "description": "Bulky riders use one less cell (min 1)",
+      "tag": "FREIGHT"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+PASS: manual dispatch, capacity, patience, scoring, slow motion, 5-day run, upgrades, break rooms and rewards. Delivered=137, reputation=100, tips=309
+PASS: native LOOK route, position, express, hold/board, capacity, Corporate HQ week, metrics and achievements. Delivered=143, reputation=100, tips=64
+PASS: content catalog, protected manual calls, native ETA, automatic reassignment, augments, Friday outage, hotel full week, profile round trip, inspector rendering. Hotel delivered=140, reputation=100, tips=202
+PASS: wallet reconciliation, insufficient funds, shop purchase, sold-out stock, price escalation, paid extras, reroll protection, once-per-night services, score separation, shop rendering.
+tower,mode,seed,delivered,gross,spent,left,score,paid upgrades,cashout tips,cashout BP,won
+Startup Office,quick,42,140,1770,1720,50,10935,7,640,5,true
+Startup Office,quick,2026,129,1607,1470,137,9071,6,440,4,true
+Startup Office,normal,42,547,10510,10170,340,130528,11,4000,8,true
+Startup Office,normal,2026,492,8522,8035,487,95689,9,3150,7,true
+Corporate HQ,quick,42,160,3904,3695,209,25114,10,1455,8,true
+Corporate HQ,quick,2026,136,2313,2085,228,14208,7,640,5,true
+Corporate HQ,normal,42,500,11970,11870,100,154327,13,4000,8,true
+Corporate HQ,normal,2026,505,11048,10365,683,136133,12,2400,6,true
+Grand Hotel,quick,42,160,4361,4185,176,28270,12,1455,8,true
+Grand Hotel,quick,2026,142,2722,2495,227,17716,8,875,6,true
+Grand Hotel,normal,42,554,17420,16755,665,233761,14,7150,11,true
+Grand Hotel,normal,2026,490,11122,10440,682,136871,11,3150,7,true
+PASS: original simulator default benchmark matches 12/12.
+PASS: desktop launched in Xvfb; no error output (deliberately stopped after 5 seconds).
